@@ -1,0 +1,12 @@
+{
+  "main": "api.yaml",
+  "name": "API_ASSET_NAME",
+  "classifier": "oas",
+  "groupId": "BG_FINANCE_ID",
+  "organizationId": "BG_FINANCE_ID",
+  "assetId": "api-asset-id",
+  "version": "1.0.0",
+  "apiVersion": "1.0.0",
+  "originalFormat": "oas",
+  "dependencies": []
+}

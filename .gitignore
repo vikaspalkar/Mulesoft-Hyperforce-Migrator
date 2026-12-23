@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+.vscode/
+
+# What the app writes at run time: the ID map
+data/*
+!data/.gitkeep
+
+# Release builds
+dist/

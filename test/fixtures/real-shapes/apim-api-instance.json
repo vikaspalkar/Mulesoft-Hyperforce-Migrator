@@ -1,0 +1,18 @@
+{
+  "id": 1001,
+  "instanceLabel": "API_INSTANCE_LABEL",
+  "technology": "mule4",
+  "groupId": "BG_RETAIL_ID",
+  "assetId": "API_ASSET_ID",
+  "assetVersion": "1.0.0",
+  "endpoint": {
+    "type": "raml",
+    "uri": "https://APP_HOST.example.invalid",
+    "proxyUri": null,
+    "isCloudHub": false,
+    "deploymentType": "CH",
+    "referencesUserDomain": null,
+    "responseTimeout": null,
+    "muleVersion4OrAbove": true
+  }
+}
